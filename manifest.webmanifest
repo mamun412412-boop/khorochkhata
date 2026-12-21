@@ -1,0 +1,29 @@
+{
+  "id": "./expense-tracker.html",
+  "name": "খরচখাতা — দৈনিক ব্যয়ের হিসাব",
+  "short_name": "খরচখাতা",
+  "description": "প্রতিদিনের খরচ লিখুন, বাজেট দেখুন এবং ব্যয় ট্র্যাক করুন।",
+  "lang": "bn-BD",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f7f2",
+  "theme_color": "#f6f7f2",
+  "icons": [
+    {
+      "src": "./app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
